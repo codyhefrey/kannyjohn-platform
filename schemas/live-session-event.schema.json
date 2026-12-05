@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kannyjohn.dev/schemas/live-session-event.schema.json",
+  "title": "KANNYJOHN LIVE Session Event",
+  "description": "Draft public event envelope. Not a TikTok API schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["event_id", "event_type", "schema_version", "occurred_at", "session_id", "actor_type", "data"],
+  "properties": {
+    "event_id": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "event_type": { "type": "string", "enum": ["live.session.created", "live.session.approval_requested", "live.session.approved", "live.session.blocked", "live.session.started", "live.session.ended", "live.session.failed"] },
+    "schema_version": { "type": "string", "const": "0.1.0" },
+    "occurred_at": { "type": "string", "format": "date-time" },
+    "session_id": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "actor_type": { "type": "string", "enum": ["owner", "system", "host", "provider"] },
+    "data": { "type": "object", "maxProperties": 32 }
+  }
+}
