@@ -29,4 +29,4 @@ Never publish API keys, stream keys, passwords, voice samples, identity referenc
 
 ## Licence
 
-No open-source licence has been granted by this repository at this stage. Public visibility is not permission to copy, modify, redistribute, or use the code commercially.
+The `LICENSE` file in this public repository grants the MIT licence for the contents of this repository, subject to its terms. This licence does not grant rights to code, assets, trademarks, voice or identity materials, or other intellectual property held only in the private enterprise repository or owned separately. Public visibility alone does not grant rights beyond the applicable licence.
